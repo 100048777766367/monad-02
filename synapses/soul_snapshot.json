@@ -5,10 +5,10 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/monad",
-        "generation_epoch": 180
+        "generation_epoch": 181
     },
-    "timestamp": 1797540089,
-    "consensus": 0.9029,
+    "timestamp": 1797572733,
+    "consensus": 0.9032,
     "peers": [
         "100048777766367/retina",
         "100048777766367/cochlea",
