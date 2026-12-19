@@ -6,18 +6,18 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/monad",
-        "generation_epoch": 183
+        "generation_epoch": 184
     },
-    "generation_epoch": 183,
-    "timestamp": 1797626598,
-    "decision": 0.9037,
+    "generation_epoch": 184,
+    "timestamp": 1797658562,
+    "decision": 0.904,
     "command_pulse": [
-        0.9037,
-        0.0963
+        0.904,
+        0.096
     ],
     "features": [
-        0.9037,
-        0.0963
+        0.904,
+        0.096
     ],
     "gossip_network": [
         "100048777766367/retina",
@@ -26,5 +26,5 @@
         "100048777766367/olfactory",
         "100048777766367/seed"
     ],
-    "quantum_cid": "50b58d510eb9d4fb9681c2f897bb5914ea645716d7e61bcf851eef8e8e5ad5f4a0f4c3a20024c4a7e73ba176c61f93ef4f04752ac74fddbf981be1e8161518a3"
+    "quantum_cid": "35b4d762c0b19a298fa3f732da3f7e865f3ffe29ac4bd2ef80b02f884d89f35fb16246c8acc54c83692c0e42c1dc9bf9ddcb45c3f82c8c23f072bcd9ac79ff45"
 }
